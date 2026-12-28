@@ -6,7 +6,7 @@ type Location = { lat: number; lng: number; name?: string; address?: string };
 type Props = { location?: Location | null };
 
 
-const WA_NUMBER = "6281586950264"; 
+const WA_NUMBER = "6285286362337"; 
 const WA_MESSAGE = encodeURIComponent("Hallo kak, boleh info pricelist wisuda?");
 const WA_HREF = `https://wa.me/${WA_NUMBER}?text=${WA_MESSAGE}`;
 
