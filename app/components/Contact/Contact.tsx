@@ -14,7 +14,7 @@ const socials = [
   {
     name: "WhatsApp",
     Icon: SiWhatsapp,
-    handle: "ADMIN (irfan)",
+    handle: "ADMIN (lea)",
     href: WA_HREF,
   },
   {
